@@ -21,7 +21,8 @@
         "test_size": 1133,
         "random_seed": 42,
         "test_fraction": 0.15,
-        "validation_fraction": 0.15
+        "validation_fraction": 0.15,
+        "manifest": "full_dataset_split_manifest.json"
     },
     "training": {
         "batch_size": 32,
