@@ -5,7 +5,7 @@ This project focuses on developing a **Facemask Detection Model** to identify in
 
 ## Key Features
 - **Model Architecture**: 
-  - Utilized **Keras (TensorFlow)** and **OpenCV** to implement the model.
+  - Utilized **PyTorch** and **OpenCV** to implement the model.
   - Added a custom classification head on top of the pre-trained **MobileNetV2** model for binary classification (mask/no mask).
   
 - **Training Strategy**: 
@@ -16,12 +16,6 @@ This project focuses on developing a **Facemask Detection Model** to identify in
 - **Performance Metrics**: 
   - Achieved **99% accuracy** in just **20 epochs**.
   - Demonstrated high performance on both images and videos.
-
-## Tools & Technologies
-- **Python**: Programming language used for model development.
-- **Keras**: For building and training the deep learning model.
-- **TensorFlow**: Backend for Keras, providing the necessary computation framework.
-- **OpenCV**: For image processing and handling video input.
 
 ## Results
 The model successfully detects facemasks with high accuracy, contributing to efforts in managing public health during the COVID-19 pandemic.
